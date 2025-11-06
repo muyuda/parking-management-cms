@@ -1,0 +1,5 @@
+{
+  "name": "Parking Management CMS",
+  "description": "A comprehensive Content Management System for managing parking facilities, including analytics, activity tracking, membership, and user administration. The dashboard provides insights into parking recaps, card usage, and member statistics.",
+  "requestFramePermissions": []
+}
